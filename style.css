@@ -1,0 +1,28 @@
+table {
+  font-family: arial, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+td, th {
+  text-align: left;
+  padding: 8px;
+  border-bottom: 1px solid black;
+  
+}
+
+tr:nth-child(even) {
+  background-color: #dddddd;
+}
+tr{
+    border-bottom: 1px solid black;
+}
+tr:nth-child(1){
+color: brown;
+
+}
+caption{
+text-align: left;
+font-size: 30px;
+color: brown;
+}
